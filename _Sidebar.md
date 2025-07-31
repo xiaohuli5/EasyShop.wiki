@@ -1,1 +1,1 @@
-## [**主类接口篇**](abc.io)
+## [**主类接口篇**](https://github.com/xiaohuli5/Try/wiki/%E4%B8%BB%E7%B1%BB%E6%8E%A5%E5%8F%A3%E7%AF%87%EF%BC%88IExtend%EF%BC%89)
